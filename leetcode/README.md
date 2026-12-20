@@ -1,2 +1,16 @@
-# CodeHub 
 A collection of LeetCode questions to ace the coding interview! - Created using [CodeHub](https://github.com/rishijain07/CodeHub)
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0069-sqrtx) |
+<!---LeetCode Topics End-->
