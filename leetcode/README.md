@@ -13,4 +13,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0069-sqrtx) |
+## String
+|  |
+| ------- |
+| [0038-count-and-say](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0038-count-and-say) |
 <!---LeetCode Topics End-->
