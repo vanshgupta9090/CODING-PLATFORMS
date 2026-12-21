@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0069-sqrtx) |
 ## Binary Search
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0038-count-and-say](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0038-count-and-say) |
+| [0043-multiply-strings](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0043-multiply-strings) |
 ## Array
 |  |
 | ------- |
@@ -27,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0040-combination-sum-ii) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/vanshgupta9090/CODING-PLATFORMS/tree/master/LeetCode/0043-multiply-strings) |
 <!---LeetCode Topics End-->
